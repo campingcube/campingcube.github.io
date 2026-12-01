@@ -21,7 +21,7 @@ if(/^tel:/.test(h)&&!/15449701/.test(h))return'call';
 if(/pf\.kakao\.com/.test(h))return'call';return null;}
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
 var k=kind(a.getAttribute('href')||'');if(k){gtag('event','conversion',{send_to:AW+L[k],transport_type:'beacon'});
-try{if(window.wcs&&k!=='yt'){window.wcs_add=window.wcs_add||{};wcs_add['wa']='1e0b6d7e76b4da0';var _nasa={};_nasa['cnv']=wcs.cnv(k==='call'?'4':'5','1');wcs_do(_nasa);}}catch(err){}}},true);})();
+try{if(window.wcs&&k!=='yt'){window.wcs_add=window.wcs_add||{};['1e0b6d7e76b4da0','s_446019dd1ed4'].forEach(function(w){wcs_add['wa']=w;var _nasa={};_nasa['cnv']=wcs.cnv(k==='call'?'4':'5','1');wcs_do(_nasa);});}}catch(err){}}},true);})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="차박·캠핑 파워뱅크 사용시간 무료 계산기. 잭커리·루트웨이·엠디홍 파워뱅크로 전기장판, 냉장고를 몇 시간 쓸 수 있는지 바로 계산하고, 에러코드 뜻과 주행충전기 설치 영상도 확인하세요.">
@@ -820,6 +820,10 @@ if(location.hash==="#errors"&&ERRCODES[brand]){setErrOpen(true);setTimeout(()=>$
 if(!wcs_add) var wcs_add = {};
 wcs_add["wa"] = "1e0b6d7e76b4da0";
 if(window.wcs) {
+  wcs_do();
+  // 네이버 검색광고 프리미엄 로그분석(전환 측정)
+  wcs_add["wa"] = "s_446019dd1ed4";
+  wcs.inflow("campingcube.co.kr");
   wcs_do();
 }
 </script>
