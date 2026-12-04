@@ -271,7 +271,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </header>
 
   <div class="install" id="install" hidden>
-    <img src="icons/icon-192-v2.png" alt="" width="44" height="44">
+    <img src="icons/icon-192-v2.png" alt="캠핑큐브플러스 로고" width="44" height="44">
     <div class="install-txt"><b>앱으로 설치하기</b><span id="installHint">홈 화면에 추가하면 앱처럼 바로 열 수 있어요. 캠핑장에서 인터넷이 안 돼도 쓸 수 있어요.</span></div>
     <button type="button" class="install-btn" id="installBtn">설치</button>
     <a class="install-btn" id="openOut" href="#" hidden>브라우저로 열기</a>
@@ -735,7 +735,7 @@ renderTabs();renderModels();renderPreset();refresh();
   ];
   const track=$("vTrack"), dots=$("vDots");
   track.innerHTML=VIDEOS.map((v,i)=>`<article class="vcard" data-i="${i}">
-      <div class="vframe"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy">
+      <div class="vframe"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="파워뱅크 설치 영상 미리보기" loading="lazy">
         <button type="button" class="vplay" data-vid="${v.id}" aria-label="${v.title} 영상 재생"></button></div>
       <div class="vmeta"><span class="vtag">${v.tag}</span><b>${v.title}</b></div></article>`).join("");
   dots.innerHTML=VIDEOS.map((_,i)=>`<span${i?"":" class=\"on\""}></span>`).join("");
