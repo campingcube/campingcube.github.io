@@ -243,11 +243,13 @@ details p{margin:10px 0 0;color:var(--muted)}
 .wg-pick h3::after{content:" ›";color:var(--ph-ink)}
 .wg-tag{display:inline-block;margin:0 0 8px;padding:2px 10px;border-radius:999px;background:var(--soft);font-size:.8rem;font-weight:700;color:var(--muted)}
 .wg-note{margin:16px 0 0;padding:14px 18px;border-radius:16px;background:var(--ph);color:var(--ph-ink);font-size:.92rem}
-.wg-line{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.wg-img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;margin:0 0 12px;background:#fff}
-.wg-line .card ul{margin:8px 0 0;padding-left:18px}
-.wg-line .card li{margin:4px 0}
-.wg-line .card li small{color:var(--muted)}
+.wg-gh{margin:26px 0 12px;font-size:1.08rem}
+.wg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.wg-p{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.wg-p img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;display:block;background:#fff}
+.wg-p figcaption{padding:10px 12px 12px;line-height:1.35}
+.wg-p b{display:block;font-size:.95rem}
+.wg-p small{display:block;margin-top:3px;color:var(--muted);font-size:.8rem}
 .wg-gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .wg-gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block;background:#fff}
 .wg-svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
@@ -293,18 +295,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <div class="trust"><section id="lineup">
-<h2>매장에서 볼 수 있는 웨버그릴</h2>
-<p class="sub">캠핑큐브플러스는 거의 모든 웨버그릴 제품을 취급해요. 많이 찾으시는 라인업을 모았어요.</p>
-<div class="wg-line">
-<div class="card"><img class="wg-img" loading="lazy" decoding="async" src="images/weber/kettle.jpg" alt="웨버 오리지널 케틀 프리미엄 57cm 숯 그릴" width="800" height="600"><p class="wg-tag">숯 · 차콜</p><h3>케틀 그릴</h3><ul><li>컴팩트 케틀 47cm · 57cm</li><li>오리지널 케틀 47cm · 57cm</li><li>오리지널 케틀 프리미엄 57cm</li><li>퍼포머 프리미엄 57cm <small>작업대 일체형</small></li></ul></div>
-<div class="card"><img class="wg-img" loading="lazy" decoding="async" src="images/weber/portable.jpg" alt="웨버 고애니웨어 차콜 포터블 숯 그릴" width="800" height="600"><p class="wg-tag">숯 · 포터블</p><h3>들고 다니는 숯 그릴</h3><ul><li>스모키죠 프리미엄 <small>37cm</small></li><li>점보죠 <small>47cm</small></li><li>고애니웨어 차콜 <small>사각</small></li></ul></div>
-<div class="card"><img class="wg-img" loading="lazy" decoding="async" src="images/weber/kamado.jpg" alt="웨버 서밋 카마도 E6 숯 그릴" width="800" height="600"><p class="wg-tag">숯 · 훈연</p><h3>훈연기·카마도</h3><ul><li>스모키 마운틴 쿠커 37 · 47 · 57cm</li><li>서밋 카마도 E6</li></ul></div>
-<div class="card"><img class="wg-img" loading="lazy" decoding="async" src="images/weber/traveler.jpg" alt="웨버 트래블러 레드 접이식 가스그릴" width="800" height="600"><p class="wg-tag">가스 · 포터블</p><h3>Q 시리즈·트래블러</h3><ul><li>Q2200N <small>1버너</small> · Q2800N+ <small>2버너</small></li><li>트래블러 · 트래블러 컴팩트 <small>접이식 카트형</small></li></ul></div>
-<div class="card"><img class="wg-img" loading="lazy" decoding="async" src="images/weber/spirit.jpg" alt="웨버 스피릿 E-315 3버너 가스그릴" width="800" height="600"><p class="wg-tag">가스 · 대형</p><h3>스피릿·제네시스·슬레이트</h3><ul><li>스피릿 E-315 <small>3버너</small></li><li>제네시스 SE-EPX-335</li><li>슬레이트 가스 그리들 43 · 76cm <small>철판</small></li></ul></div>
-<div class="card"><img class="wg-img" loading="lazy" decoding="async" src="images/weber/lumin.jpg" alt="주방 조리대 위의 웨버 루민 전기그릴과 루민 컴팩트" width="800" height="600"><p class="wg-tag">전기</p><h3>루민 전기그릴</h3><ul><li>루민 컴팩트</li><li>루민 <small>대형</small></li></ul></div>
+<h2>취급하는 웨버그릴</h2>
+<p class="sub">웨버코리아에서 판매하는 그릴을 캠핑큐브플러스에서 모두 상담·주문할 수 있어요.</p>
+<h3 class="wg-gh">숯(차콜) · 케틀 그릴</h3><div class="wg-grid">
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/original-47.jpg" alt="웨버 오리지널 케틀 47cm" width="600" height="450"><figcaption><b>오리지널 케틀 47cm</b><small>2~4인 · 기본 케틀</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/original-57.jpg" alt="웨버 오리지널 케틀 57cm" width="600" height="450"><figcaption><b>오리지널 케틀 57cm</b><small>3~6인 · 기본 케틀</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/kettle-premium-57.jpg" alt="웨버 오리지널 케틀 프리미엄 57cm" width="600" height="450"><figcaption><b>오리지널 케틀 프리미엄 57cm</b><small>3~8인 · 재 청소가 쉬운 프리미엄</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/compact-47.jpg" alt="웨버 컴팩트 케틀 47cm" width="600" height="450"><figcaption><b>컴팩트 케틀 47cm</b><small>2~4인 · 가볍게 시작하는 케틀</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/compact-57.jpg" alt="웨버 컴팩트 케틀 57cm" width="600" height="450"><figcaption><b>컴팩트 케틀 57cm</b><small>3~6인 · 가볍게 시작하는 케틀</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/performer-57.jpg" alt="웨버 퍼포머 프리미엄 57cm" width="600" height="450"><figcaption><b>퍼포머 프리미엄 57cm</b><small>4~8인 · 작업대 일체형</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/ranch-kettle-94.jpg" alt="웨버 랜치케틀 94cm" width="600" height="450"><figcaption><b>랜치케틀 94cm</b><small>최대 20인분 · 단체·펜션용 대형</small></figcaption></figure>
+</div><h3 class="wg-gh">숯(차콜) · 휴대용</h3><div class="wg-grid">
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/smokey-joe.jpg" alt="웨버 스모키죠 프리미엄" width="600" height="450"><figcaption><b>스모키죠 프리미엄</b><small>1~3인 · 37cm 캠핑용</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/jumbo-joe.jpg" alt="웨버 점보죠" width="600" height="450"><figcaption><b>점보죠</b><small>2~5인 · 47cm 캠핑용</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/go-anywhere.jpg" alt="웨버 고애니웨어 차콜" width="600" height="450"><figcaption><b>고애니웨어 차콜</b><small>1~3인 · 사각 휴대용</small></figcaption></figure>
+</div><h3 class="wg-gh">숯(차콜) · 훈연기·카마도</h3><div class="wg-grid">
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/smc-37.jpg" alt="웨버 스모키 마운틴 쿠커 37cm" width="600" height="450"><figcaption><b>스모키 마운틴 쿠커 37cm</b><small>2~5인 · 훈연기 스몰</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/smc-47.jpg" alt="웨버 스모키 마운틴 쿠커 47cm" width="600" height="450"><figcaption><b>스모키 마운틴 쿠커 47cm</b><small>4~8인 · 훈연기 미디엄</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/smc-57.jpg" alt="웨버 스모키 마운틴 쿠커 57cm" width="600" height="450"><figcaption><b>스모키 마운틴 쿠커 57cm</b><small>6~12인 · 훈연기 라지</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/summit-kamado.jpg" alt="웨버 서밋 카마도 E6" width="600" height="450"><figcaption><b>서밋 카마도 E6</b><small>4~10인 · 61cm 카마도</small></figcaption></figure>
+</div><h3 class="wg-gh">가스 · 휴대용</h3><div class="wg-grid">
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/q2200n.jpg" alt="웨버 Q2200N" width="600" height="450"><figcaption><b>Q2200N</b><small>2~5인 · 1버너 포터블</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/q2800n.jpg" alt="웨버 Q2800N+" width="600" height="450"><figcaption><b>Q2800N+</b><small>3~6인 · 2버너 포터블</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/traveler-black.jpg" alt="웨버 트래블러 블랙" width="600" height="450"><figcaption><b>트래블러 블랙</b><small>2~6인 · 접이식 카트형</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/traveler-red.jpg" alt="웨버 트래블러 레드" width="600" height="450"><figcaption><b>트래블러 레드</b><small>2~6인 · 접이식 카트형</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/traveler-blue.jpg" alt="웨버 트래블러 블루" width="600" height="450"><figcaption><b>트래블러 블루</b><small>2~6인 · 접이식 카트형</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/traveler-stealth.jpg" alt="웨버 트래블러 스텔스" width="600" height="450"><figcaption><b>트래블러 스텔스</b><small>2~6인 · 접이식 카트형</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/traveler-compact.jpg" alt="웨버 트래블러 컴팩트" width="600" height="450"><figcaption><b>트래블러 컴팩트</b><small>2~4인 · 접이식 카트형(소)</small></figcaption></figure>
+</div><h3 class="wg-gh">가스 · 정원용</h3><div class="wg-grid">
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/spirit-e315.jpg" alt="웨버 스피릿 E-315" width="600" height="450"><figcaption><b>스피릿 E-315</b><small>4~8인 · 3버너</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/genesis-335.jpg" alt="웨버 제네시스 SE-EPX-335" width="600" height="450"><figcaption><b>제네시스 SE-EPX-335</b><small>6~12인 · 3버너 대형</small></figcaption></figure>
+</div><h3 class="wg-gh">전기</h3><div class="wg-grid">
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/lumin-compact.jpg" alt="웨버 루민 컴팩트 전기그릴" width="600" height="450"><figcaption><b>루민 컴팩트 전기그릴</b><small>1~4인 · 콘센트만 있으면 OK</small></figcaption></figure>
+<figure class="wg-p"><img loading="lazy" decoding="async" src="images/weber/lumin.jpg" alt="웨버 루민 전기그릴" width="600" height="450"><figcaption><b>루민 전기그릴</b><small>2~6인 · 콘센트만 있으면 OK</small></figcaption></figure>
 </div>
 <p style="margin-top:18px"><a class="btn p" href="weber.html#models">전체 모델 비교 ›</a><a class="btn g" href="https://mkt.shopping.naver.com/link/68521a152b4ab36a9ced51f2" target="_blank" rel="noopener">스마트스토어 최신 가격</a></p>
-<p class="sub" style="margin-top:4px">가격은 프로모션 기간에 따라 달라져 네이버 스마트스토어에서 확인하실 수 있어요. 전시 모델은 바뀔 수 있으니 보고 싶은 모델은 미리 물어봐 주세요.</p>
+<p class="sub" style="margin-top:4px">가격은 프로모션 기간에 따라 달라져 네이버 스마트스토어에서 확인하실 수 있어요. 매장 전시 모델은 바뀔 수 있으니 보고 싶은 모델은 미리 물어봐 주세요. 인원은 대략적인 기준이에요.</p>
 </section></div>
 
 <section id="showroom">
