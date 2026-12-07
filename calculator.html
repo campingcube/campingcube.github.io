@@ -586,7 +586,7 @@ function renderModels(){
   if(brand==="GSP"){
     $("models").innerHTML=`<div class="consult">
       <div class="ctitle">GSP 파워뱅크는 전화 상담 후 안내해 드려요</div>
-      <p>차량과 캠핑 스타일에 맞는 모델을 직접 추천해 드려요. GSP 파워뱅크도 주행충전기와 함께 구매하시면 설치비가 무료예요 (국산 SUV, 카니발, 스타리아 기준).</p>
+      <p>차량과 캠핑 스타일에 맞는 모델을 직접 추천해 드려요. 주행충전기가 내장된 GSP 올인원 파워뱅크(300A·210A)를 구매하시면 설치비가 무료예요 (국산 SUV, 카니발, 스타리아 기준). <a href="gsp.html">GSP 올인원 모델 보기</a></p>
       <div class="phone"><a href="tel:${PHONE.replace(/-/g,"")}">📞 ${PHONE}</a><button type="button" class="ghost" id="copyPhone">번호 복사</button></div>
       <p class="hint">${sel?`아래 계산은 지금 고른 모델(${getModel(sel).name}) 기준이에요.`:"다른 브랜드 탭에서 모델을 고르면 사용시간을 계산해 볼 수 있어요."}</p>
     </div>`;
