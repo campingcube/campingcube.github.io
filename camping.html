@@ -21,7 +21,7 @@ if(/^tel:/.test(h)&&!/15449701/.test(h))return'call';
 if(/pf\.kakao\.com/.test(h))return'call';return null;}
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
 var k=kind(a.getAttribute('href')||'');if(k){gtag('event','conversion',{send_to:AW+L[k],transport_type:'beacon'});
-try{if(window.wcs&&k!=='yt'){window.wcs_add=window.wcs_add||{};['1e0b6d7e76b4da0','s_17cf6ad769a2','s_446019dd1ed4'].forEach(function(w){wcs_add['wa']=w;var _nasa={};_nasa['cnv']=wcs.cnv(k==='call'?'4':'5','1');wcs_do(_nasa);});}}catch(err){}}},true);})();
+try{if(window.wcs&&k!=='yt'){window.wcs_add=window.wcs_add||{};wcs_add['wa']='s_17cf6ad769a2';var _conv={};_conv.type=(k==='call'?'lead':'custom001');wcs.trans(_conv);}}catch(err){}}},true);})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>파주 캠핑용품 매장 | 텐트, 타프, 테이블, 파라솔 전시 | 캠핑큐브플러스</title>
@@ -296,11 +296,11 @@ if(!wcs_add) var wcs_add = {};
 wcs_add["wa"] = "1e0b6d7e76b4da0";
 if(window.wcs) {
   wcs_do();
-  // 네이버 검색광고 프리미엄 로그분석(전환 측정)
-  wcs_add["wa"] = "s_17cf6ad769a2";
+  // 네이버 광고 전환 추적(wcs.trans 방식). campingcube.co.kr 키(s_17cf)를 마지막에 둔다
+  wcs_add["wa"] = "s_446019dd1ed4";
   wcs.inflow("campingcube.co.kr");
   wcs_do();
-  wcs_add["wa"] = "s_446019dd1ed4";
+  wcs_add["wa"] = "s_17cf6ad769a2";
   wcs.inflow("campingcube.co.kr");
   wcs_do();
 }
