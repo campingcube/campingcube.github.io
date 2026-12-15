@@ -324,7 +324,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section data-panel="models" hidden>
   <h2>전체 모델</h2>
-  <p class="lede">캠핑큐브플러스에서 판매하는 웨버 그릴입니다. 취소선 가격은 웨버코리아 공식몰 정가입니다. 11월 30일까지 블랙프라이데이 할인 중인 그릴은 "블프 20%" 표시가 붙어 있어요.</p>
+  <p class="lede">캠핑큐브플러스에서 판매하는 웨버 그릴입니다. 취소선 가격은 웨버코리아 공식몰 정가입니다. 행사 가격과 실제 판매가는 모델마다 [가격 보기]를 누르면 스마트스토어에서 바로 확인할 수 있어요.</p>
   <div class="filters"><span class="label">연료</span><div class="chips" id="m-fuel"></div></div>
   <div class="cards" id="model-cards"></div>
 </section>
@@ -370,7 +370,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="model-table" style="margin-top:28px">
   <details>
     <summary><b>웨버그릴 25종 한눈에 보기 (표)</b></summary>
-    <p class="lede">경기 파주 캠핑큐브플러스(웨버그릴 브랜드샵)에서 판매하는 웨버그릴 25종입니다. 알맞은 인원은 매장 판매 경험을 기준으로 잡은 값이고, 가격은 2026년 11월 19일 스토어 판매가 기준(블랙프라이데이 할인은 11월 30일까지)이라 행사에 따라 바뀔 수 있습니다.</p>
+    <p class="lede">경기 파주 캠핑큐브플러스(웨버그릴 브랜드샵)에서 판매하는 웨버그릴 25종입니다. 알맞은 인원은 매장 판매 경험을 기준으로 잡은 값이고, 가격은 평소 스토어 판매가 기준이라 행사에 따라 바뀔 수 있습니다.</p>
     <div style="overflow-x:auto">
     <table style="border-collapse:collapse;width:100%;font-size:14px">
       <thead><tr><th style="text-align:left;padding:6px">모델</th><th style="text-align:left;padding:6px">연료</th><th style="text-align:left;padding:6px">크기·형태</th><th style="text-align:left;padding:6px">알맞은 인원</th><th style="text-align:right;padding:6px">판매가</th></tr></thead>
@@ -413,7 +413,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <footer>
   <div class="wrap">
     <div>이 페이지는 캠핑큐브플러스가 만든 구매 안내이며, 웨버 공식 페이지가 아닙니다.</div>
-    <div>가격은 2026년 11월 19일 기준입니다. 블랙프라이데이(11월 16일~30일) 동안 일부 그릴은 정상가에서 20% 할인하고, 대상 액세서리는 10만 원 이상 사면 20% 쿠폰이 적용됩니다. 실제 판매가와 재고는 스마트스토어에서 확인해 주세요.</div>
+    <div>가격은 평소 스토어 판매가 기준이며 행사에 따라 바뀔 수 있습니다. 실제 판매가와 재고는 스마트스토어에서 확인해 주세요.</div>
     <div>스토어 주소: <span id="store-url"></span></div>
     <div>캠핑큐브플러스 웨버그릴 전시장: 경기도 파주시 중앙로 70, 2층 · 전화 <a href="tel:03180712248" style="color:inherit">031-8071-2248</a> · 전원주택·타운하우스 바베큐, 주민공동 바베큐장, 펜션·글램핑장 그릴 설치 상담</div>
     <div><a href="https://campingcube.co.kr/store.html" style="color:inherit">매장 안내·오시는 길</a> · <a href="https://campingcube.co.kr/jackery.html" style="color:inherit">잭커리 파워뱅크</a> · <a href="https://campingcube.co.kr/camping.html" style="color:inherit">캠핑·차박용품</a> · <a href="https://campingcube.co.kr/calculator.html" style="color:inherit">파워뱅크 사용시간 계산기</a></div>
@@ -545,6 +545,12 @@ if (PROMO_ON) {
   MODELS.forEach(m => { if (m.promo) { m.price = m.promo; m.bf = true; } });
   ACCESSORIES.forEach(a => { if (a.list) { a.price = a.list; a.bf = true; } });
 }
+/* 모델별 스마트스토어 주소 (2026-12-15). 상품 번호가 없는 모델은 스토어 검색 주소 */
+const SS = 'https://smartstore.naver.com/camping_cube/';
+const SS_NO = {'smokey-joe':'8166947377','go-anywhere':'11377910771','jumbo-joe':'8068728532','compact-47':'13664897678','compact-57':'13664891690','kettle-47':'11467067306','kettle-premium-57':'13647177800','performer':'8957509223','smc-37':'9322527274','smc-47':'9322597512','kamado':'13093455266','q2200n':'13342039150','q2800n':'13278987265','traveler-color':'13647184582','spirit-e315':'13620578676','genesis-epx335':'12182332673','lumin-compact':'13674684867'};
+const SS_Q = {'kettle-57':'웨버 오리지널 케틀 57','smc-57':'웨버 스모키 마운틴','traveler-compact':'웨버 트래블러 컴팩트','traveler':'웨버 트래블러','traveler-blue':'웨버 트래블러','slate-43':'웨버 슬레이트','slate-76':'웨버 슬레이트','lumin':'웨버 루민'};
+const storeFor = m => SS_NO[m.id] ? SS + 'products/' + SS_NO[m.id] : SS + 'search?q=' + encodeURIComponent(SS_Q[m.id] || '웨버 ' + m.name);
+const KAKAO = 'https://pf.kakao.com/_Kxnexmxj/chat';
 const modelById = id => MODELS.find(m => m.id === id);
 const accById = id => ACCESSORIES.find(a => a.id === id);
 const fitRank = (a, m) => a.fit.includes(m.id) || a.fit.includes(m.family) ? 3 : a.fit.includes(m.fuel) ? 2 : a.fit.includes('*') ? 1 : 0;
@@ -638,9 +644,10 @@ function pickTop(sorted, fuels){
     <ul class="reasons">${x.r.map(([k,t]) => `<li><span class="${k}">${k==='p'?'＋':'−'}</span><span>${t}</span></li>`).join('')}</ul>
     <div class="why"><b>이런 분께 좋아요</b>${x.m.desc}</div>
     ${setHtml(x.m)}
-    <div class="actions">${setsFor(x.m).map(s => `<button class="btn primary" type="button" data-cost="${s.id}">세트 금액 보기</button>`).join('')}
-      <button class="btn ${setsFor(x.m).length?'':'primary'}" type="button" data-cost="${x.m.id}">액세서리 더해서 계산</button>
-      <a class="btn" href="${STORE_URL}" target="_blank" rel="noopener">스토어에서 보기</a></div>
+    <div class="actions">${setsFor(x.m).map(s => `<button class="btn" type="button" data-cost="${s.id}">세트 금액 보기</button>`).join('')}
+      <button class="btn" type="button" data-cost="${x.m.id}">액세서리 더해서 계산</button>
+      <a class="btn primary" href="${storeFor(x.m)}" target="_blank" rel="noopener">이 모델 가격 보기</a>
+      <a class="btn" href="${KAKAO}" target="_blank" rel="noopener">카톡으로 재고 문의</a></div>
   </article>`).join('');
 }
 document.getElementById('rec-form').addEventListener('change', renderRec);
@@ -654,7 +661,7 @@ function renderModels(){
   document.getElementById('model-cards').innerHTML = MODELS.filter(m => f==='전체' || m.fuel===f).map(m => `<article class="card">
     <div class="rec-name">${m.name}</div>${priceBlock(m)}${tagsHtml(m)}
     <div class="note">${m.desc}</div>${setHtml(m)}
-    <div class="actions"><button class="btn" type="button" data-cost="${setsFor(m)[0] ? setsFor(m)[0].id : m.id}">금액 계산</button></div>
+    <div class="actions"><a class="btn primary" href="${storeFor(m)}" target="_blank" rel="noopener">가격 보기</a><button class="btn" type="button" data-cost="${setsFor(m)[0] ? setsFor(m)[0].id : m.id}">금액 계산</button></div>
   </article>`).join('');
 }
 document.getElementById('m-fuel').addEventListener('change', renderModels);
@@ -693,6 +700,7 @@ function calc(){
 }
 function renderCost(){
   const c = calc();
+  document.getElementById('store-cost').href = storeFor(modelById(cost.model));
   document.getElementById('receipt').innerHTML = `<p class="r-title">예상 금액</p>
     ${c.lines.map(l => `<div class="line"><span>${l.name}${l.qty>1?` × ${l.qty}`:''}</span><span>${won(l.qty*l.unit)}</span></div>`).join('')}
     ${c.save ? `<div class="line save"><span>세트로 아낀 금액</span><span>${won(c.save)}</span></div>` : ''}
