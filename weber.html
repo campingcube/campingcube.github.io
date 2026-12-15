@@ -549,7 +549,9 @@ if (PROMO_ON) {
 const SS = 'https://smartstore.naver.com/camping_cube/';
 const SS_NO = {'smokey-joe':'8166947377','go-anywhere':'11377910771','jumbo-joe':'8068728532','compact-47':'13664897678','compact-57':'13664891690','kettle-47':'11467067306','kettle-premium-57':'13647177800','performer':'8957509223','smc-37':'9322527274','smc-47':'9322597512','kamado':'13093455266','q2200n':'13342039150','q2800n':'13278987265','traveler-color':'13647184582','spirit-e315':'13620578676','genesis-epx335':'12182332673','lumin-compact':'13674684867'};
 const SS_Q = {'kettle-57':'웨버 오리지널 케틀 57','smc-57':'웨버 스모키 마운틴','traveler-compact':'웨버 트래블러 컴팩트','traveler':'웨버 트래블러','traveler-blue':'웨버 트래블러','slate-43':'웨버 슬레이트','slate-76':'웨버 슬레이트','lumin':'웨버 루민'};
-const storeFor = m => SS_NO[m.id] ? SS + 'products/' + SS_NO[m.id] : SS + 'search?q=' + encodeURIComponent(SS_Q[m.id] || '웨버 ' + m.name);
+/* 마케팅링크(수수료가 낮음)가 있는 모델은 이것을 먼저 쓴다. 새로 만들면 여기에 더한다 */
+const SS_MK = {'lumin':'https://mkt.shopping.naver.com/link/6ae06131bb270c6ca6311958'};
+const storeFor = m => SS_MK[m.id] ? SS_MK[m.id] : SS_NO[m.id] ? SS + 'products/' + SS_NO[m.id] : SS + 'search?q=' + encodeURIComponent(SS_Q[m.id] || '웨버 ' + m.name);
 const KAKAO = 'https://pf.kakao.com/_Kxnexmxj/chat';
 const modelById = id => MODELS.find(m => m.id === id);
 const accById = id => ACCESSORIES.find(a => a.id === id);
