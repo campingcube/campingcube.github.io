@@ -155,7 +155,7 @@ details p{margin:10px 0 0;color:var(--muted)}
 .wrap{overflow-x:auto}
 .fwrap{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:center;gap:22px;text-align:left;padding:0 20px}.fimg{height:72px;width:auto;flex:none}.finfo p{margin:4px 0}@media (max-width:560px){.fwrap{flex-direction:column;align-items:center;text-align:center}}
 .ytrow{max-width:1100px;margin:0 auto 28px}.yth{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;font-size:20px}.ytg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.yt{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#222,#555);text-decoration:none}.ytp{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;background:rgba(255,0,0,.9);color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center}.ytl{position:absolute;left:12px;bottom:10px;color:#fff;font-size:14px}.yt:hover{filter:brightness(1.15)}@media(max-width:640px){.ytg{grid-template-columns:1fr}}
-.btn.kakao{background:#FEE500;color:#191919}.mbar{display:none}@media (max-width:760px){.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -2px 10px rgba(0,0,0,.08)}.mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:999px;font-weight:800;text-decoration:none;font-size:.95rem}.mbar .call{background:var(--ink);color:var(--bg)}.mbar .kakao{background:#FEE500;color:#191919}body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}.totop{bottom:calc(78px + env(safe-area-inset-bottom,0px))}}
+.btn.kakao{background:#FEE500;color:#191919}
 .yth img{vertical-align:-6px}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sci .ic,:root:not([data-theme="light"]) .ico{background:#3a3d44}:root:not([data-theme="light"]) .sci:hover .ic{background:var(--accent)}}:root[data-theme="dark"] .sci .ic,:root[data-theme="dark"] .ico{background:#3a3d44}:root[data-theme="dark"] .sci:hover .ic{background:var(--accent)}
 </style>
 <style>
@@ -217,6 +217,110 @@ details p{margin:10px 0 0;color:var(--muted)}
 .menu .sub a:hover{background:var(--soft,#f5f6f7)}
 @media (min-width:901px){.menu{overflow:visible}.menu .mi:hover>.sub,.menu .mi:focus-within>.sub{display:flex}}
 </style>
+<style id="cc-cta">
+/* ===== 캠핑큐브 공통 행동 부품 v1.1 (2026-12-15) : 공통-규칙.md 와 같은 내용 ===== */
+.cc-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 20px;border-radius:999px;font-weight:800;font-size:.97rem;text-decoration:none;line-height:1.2;border:0;text-align:center}
+.cc-btn.store{background:#03C75A;color:#fff}
+.cc-btn.kakao{background:#FEE500;color:#191919}
+.cc-btn.call{background:var(--ink,var(--fg,#111));color:var(--surface,#fff)}
+.cc-btn.line{background:transparent;color:var(--ink,var(--fg,#111));border:2px solid var(--line,#e3e5e8)}
+.cc-btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.65)}
+.cc-n{display:inline-grid;place-items:center;flex:none;width:20px;height:20px;border-radius:4px;background:#fff;color:#03C75A;font-size:.78rem;font-weight:900;line-height:1}
+.cc-hero-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.cc-row{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.cc-row .cc-btn{flex:1 1 150px;padding:0 14px}
+
+/* --- 1) 아래 고정 바 (.mbar) --- */
+.mbar{display:none}
+@media (max-width:760px){
+ .mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:var(--surface,#fff);border-top:1px solid var(--line,#e3e5e8);box-shadow:0 -2px 12px rgba(0,0,0,.10)}
+ .mbar a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;min-height:52px;padding:0 6px;border-radius:14px;font-weight:800;font-size:.95rem;text-decoration:none;line-height:1.15;text-align:center}
+ .mbar a.main{flex:2 1 0;font-size:1rem}
+ .mbar a small{display:block;font-size:.72rem;font-weight:600;opacity:.8}
+ .mbar .store{background:#03C75A;color:#fff}
+ .mbar .kakao{background:#FEE500;color:#191919}
+ .mbar .call{background:var(--ink,var(--fg,#111));color:var(--surface,#fff)}
+ .mbar .call.icon{flex:0 0 52px;padding:0;background:var(--soft,var(--sunk,#f5f6f7));border:1px solid var(--line,#e3e5e8)}
+ .mbar .map{background:var(--ink,var(--fg,#111));color:var(--surface,#fff)}
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+ .totop{bottom:calc(82px + env(safe-area-inset-bottom,0px))}
+ html.cc-embed .mbar{display:none!important}
+ html.cc-embed body{padding-bottom:0}
+}
+
+/* --- 2) 제품 카드 안 행동 버튼 (.cc-act) --- */
+.cc-act{display:flex;gap:6px;padding:0 10px 10px}
+.cc-act a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;font-weight:800;font-size:.86rem;text-decoration:none}
+.cc-act .st{flex:1;background:#03C75A;color:#fff}
+.cc-act .kk{flex:0 0 44px;background:#FEE500;color:#191919;font-size:.8rem}
+.cc-act .tl{flex:1;background:var(--ink,var(--fg,#111));color:var(--surface,#fff)}
+
+/* --- 3) 중간 행동 띠 (.cc-band) --- */
+.cc-band{margin:28px 0;padding:20px;border-radius:20px;background:var(--soft,var(--sunk,#f5f6f7));border:1px solid var(--line,#e3e5e8);text-align:left}
+.trust .cc-band{background:var(--surface,#fff)}
+.cc-band .t{margin:0 0 4px;font-size:1.08rem;font-weight:800;color:var(--ink,var(--fg,#111))}
+.cc-band .d{margin:0 0 14px;font-size:.92rem;color:var(--muted,#5f6368)}
+.cc-band .b{display:flex;flex-wrap:wrap;gap:8px;max-width:640px}
+.cc-band .b .cc-btn{flex:1 1 150px}
+.cc-band.dark{background:#111;border-color:#111}
+.cc-band.dark .t{color:#fff}.cc-band.dark .d{color:#cfd2d6}
+
+/* --- 4) 구간 바로가기 칩 (.cc-jump) --- */
+.cc-jump{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 10px;margin:0 0 6px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.cc-jump::-webkit-scrollbar{display:none}
+.cc-jump a{flex:none;display:flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--surface,#fff);border:1px solid var(--line,#e3e5e8);font-weight:700;font-size:.9rem;text-decoration:none;color:var(--ink,var(--fg,#111));white-space:nowrap}
+.cc-jump a:hover,.cc-jump a:focus-visible{border-color:var(--accent,#ffc400)}
+.cc-jump.top{max-width:1200px;margin:12px auto 0;padding:4px 20px 6px}
+@media (max-width:640px){.cc-jump.top{padding:2px 14px 4px;margin-top:10px}}
+
+/* --- 5) 접기 (.cc-fold) : 긴 제품 묶음 --- */
+details.cc-fold{padding:0;margin:0 0 10px;border-radius:16px;background:var(--surface,#fff);border:1px solid var(--line,#e3e5e8);overflow:hidden}
+details.cc-fold>summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 16px;font-weight:800;font-size:1rem;cursor:pointer}
+details.cc-fold>summary::-webkit-details-marker{display:none}
+details.cc-fold>summary .n{margin-left:auto;font-size:.82rem;font-weight:700;color:var(--muted,#5f6368)}
+details.cc-fold>summary::after{content:"＋";font-weight:800;color:var(--muted,#5f6368)}
+details.cc-fold[open]>summary::after{content:"－"}
+details.cc-fold>.fold-in{padding:0 12px 14px}
+details.cc-fold p.fold-cta{margin:12px 0 0;color:inherit}
+
+/* --- 6) 가로로 넘기는 줄 (.cc-hs) : 사진·카드 묶음, 휴대폰에서만 --- */
+@media (max-width:760px){
+ .cc-hs{display:grid!important;grid-auto-flow:column;grid-auto-columns:78%;grid-template-columns:none!important;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px;max-width:none!important}
+ .cc-hs::-webkit-scrollbar{display:none}
+ .cc-hs>*{scroll-snap-align:start}
+ .cc-hs.narrow{grid-auto-columns:44%}
+}
+
+/* --- 7) 모바일 헤더 메뉴 (.cc-mnav) --- */
+.cc-mnav{display:none}
+@media (max-width:760px){
+ .nav .menu{display:none}
+ .cc-mnav{display:block;margin:0 0 0 auto;padding:0;border:0;border-radius:0;background:none}
+ .cc-mnav>summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line,#e3e5e8);font-weight:800;font-size:.95rem;cursor:pointer;color:var(--ink,#111)}
+ .cc-mnav>summary::-webkit-details-marker{display:none}
+ .cc-mnav .bars{width:18px;height:12px;background:linear-gradient(currentColor 0 0) top/100% 2px no-repeat,linear-gradient(currentColor 0 0) center/100% 2px no-repeat,linear-gradient(currentColor 0 0) bottom/100% 2px no-repeat}
+ .cc-mnav[open]>summary{background:var(--soft,#f5f6f7)}
+ .cc-mnav-panel{position:absolute;left:0;right:0;top:100%;z-index:40;max-height:calc(100vh - 140px);overflow-y:auto;background:var(--surface,#fff);border-bottom:1px solid var(--line,#e3e5e8);box-shadow:0 14px 28px rgba(0,0,0,.18);padding:6px 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}
+ .cc-mnav-panel .h{grid-column:1/-1;margin:12px 0 2px;font-size:.78rem;font-weight:800;color:var(--muted,#5f6368);letter-spacing:.04em}
+ .cc-mnav-panel a{display:flex;align-items:center;min-height:48px;padding:0 12px;border-radius:12px;background:var(--soft,#f5f6f7);font-weight:700;font-size:.95rem;text-decoration:none;color:var(--ink,#111)}
+ .cc-mnav-panel a[aria-current="page"]{outline:2px solid var(--accent,#ffc400)}
+ .cc-mnav-panel a.st{grid-column:1/-1;justify-content:center;background:#03C75A;color:#fff}
+}
+
+/* --- 8) 휴대폰 첫 화면 정리 (jk-hero 쓰는 페이지) --- */
+@media (max-width:640px){
+ .jk-hero{padding:10px 12px 0}
+ .jk-hero-in{min-height:0}
+ .jk-cap{padding:26px 20px 22px}
+ .jk-badges{margin-bottom:12px}
+ .jk-badges li:nth-child(n+4){display:none}
+ .jk-cap>p:not(.eb){font-size:.93rem;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .jk-cap .cc-hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .jk-cap .cc-hero-cta .cc-btn{margin:0;padding:0 10px}
+ .jk-cap .cc-hero-cta .cc-btn:first-child{grid-column:1/-1;min-height:52px;font-size:1.02rem}
+}
+@media (prefers-reduced-motion:reduce){.cc-hs{scroll-snap-type:none}}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -226,6 +330,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="util"><div class="in"><a href="https://mkt.shopping.naver.com/link/68521a152b4ab36a9ced51f2" target="_blank" rel="noopener">네이버 스마트스토어</a><a href="https://youtube.com/@campingcube" target="_blank" rel="noopener">유튜브</a><a href="https://blog.naver.com/2514chul" target="_blank" rel="noopener">네이버 블로그</a><a href="store.html">오시는 길</a><a href="tel:03180712248">031-8071-2248</a></div></div>
 <header><div class="nav"><a class="logo" href="index.html" aria-label="캠핑큐브플러스 홈"><img src="images/site/logo.png" alt="캠핑큐브 CAMPING CUBE+" height="40"></a>
 <nav class="menu" aria-label="주 메뉴"><div class="mi"><a href="jackery.html">파워뱅크</a><div class="sub"><a href="jackery.html">잭커리 파워뱅크</a><a href="gsp.html">GSP 올인원 파워뱅크</a><a href="calculator.html">사용시간 계산기</a></div></div><div class="mi"><a href="charger.html">주행충전기 설치</a><div class="sub"><a href="charger.html#free">설치비 무료 조건</a><a href="charger.html#process">설치 순서</a><a href="charger.html#cars">차종별 설치 사례</a></div></div><div class="mi"><a href="weber-grill.html">바베큐그릴</a><div class="sub"><a href="weber-grill.html">웨버그릴</a><a href="aworx.html">AWORX</a></div></div><div class="mi"><a href="camping.html">캠핑·차박용품</a><div class="sub"><a href="camping.html#tentcard">텐트·타프</a><a href="camping.html#table">테이블·체어</a><a href="camping.html#etc">소품 (버너·냉장고)</a><a href="toyotomi.html">토요토미 난로</a></div></div><div class="mi"><a href="index.html#cases">설치 사례</a></div><div class="mi"><a href="store.html">매장 안내</a><div class="sub"><a href="store.html#visit">오시는 길</a><a href="store.html#zone">전시장</a><a href="store.html#faq">자주 묻는 질문</a></div></div></nav>
+<details class="cc-mnav"><summary aria-label="전체 메뉴"><span class="bars" aria-hidden="true"></span>메뉴</summary>
+<div class="cc-mnav-panel">
+<p class="h">파워뱅크 · 주행충전기</p><a href="jackery.html">잭커리 파워뱅크</a><a href="gsp.html">GSP 올인원</a><a href="charger.html">주행충전기 설치</a><a href="calculator.html">사용시간 계산기</a>
+<p class="h">바베큐그릴</p><a href="weber-grill.html">웨버그릴</a><a href="weber.html">웨버그릴 고르기</a><a href="aworx.html">AWORX 화로대</a>
+<p class="h">캠핑 · 차박</p><a href="camping.html" aria-current="page">캠핑·차박용품</a><a href="toyotomi.html">토요토미 난로</a>
+<p class="h">매장</p><a href="index.html">홈</a><a href="index.html#cases">설치 사례</a><a href="store.html">오시는 길</a>
+<a class="st" href="https://mkt.shopping.naver.com/link/68521a152b4ab36a9ced51f2" target="_blank" rel="noopener">네이버 스마트스토어</a>
+</div></details>
 </div></header>
 <div class="jk-hero" id="top"><div class="jk-hero-in"><img fetchpriority="high" src="images/site/hero-1.jpg" alt="캠핑큐브플러스 파주 매장 텐트, 캠핑용품 전시장"><div class="jk-cap">
 <p class="eb">CAMPING GEAR · 경기 파주</p>
@@ -288,7 +400,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>주소 경기도 파주시 중앙로 70, 2층 | 전화 031-8071-2248 | 이메일 2514chul@naver.com</p>
 </div></div></footer>
 <a class="totop" href="#top" aria-label="맨 위로">TOP</a>
-<nav class="mbar" aria-label="빠른 상담"><a class="call" href="tel:03180712248"><img src="images/ui/phone.svg" alt="전화 아이콘" width="22" height="22">전화 상담</a><a class="kakao" href="https://pf.kakao.com/_Kxnexmxj/chat" target="_blank" rel="noopener">카톡 상담</a></nav>
+<script id="cc-cta-js">(function(){var d=document;if(window.parent!==window)d.documentElement.classList.add('cc-embed');
+d.querySelectorAll('.cc-mnav-panel a').forEach(function(a){a.addEventListener('click',function(){var m=a.closest('details');if(m)m.removeAttribute('open')})});
+function op(){var h=location.hash.slice(1);if(!h)return;var t=null;try{t=d.getElementById(decodeURIComponent(h))}catch(e){}if(!t||!t.closest)return;var p=t.closest('details');while(p){p.open=true;p=p.parentElement?p.parentElement.closest('details'):null}}
+op();window.addEventListener('hashchange',op)})();</script>
+<nav class="mbar" aria-label="빠른 상담"><a class="store main" href="https://mkt.shopping.naver.com/link/68521a152b4ab36a9ced51f2" target="_blank" rel="noopener"><span class="cc-n" aria-hidden="true">N</span>최신 가격 보기</a><a class="kakao" href="https://pf.kakao.com/_Kxnexmxj/chat" target="_blank" rel="noopener">카톡 문의</a><a class="call icon" href="tel:03180712248" aria-label="전화 상담 031-8071-2248"><img src="images/ui/phone.svg" alt="" width="24" height="24"></a></nav>
 <!-- 네이버 애널리틱스 -->
 <script type="text/javascript" src="https://wcs.pstatic.net/wcslog.js"></script>
 <script type="text/javascript">
