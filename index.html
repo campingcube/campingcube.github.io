@@ -500,10 +500,7 @@ if(!wcs_add) var wcs_add = {};
 wcs_add["wa"] = "1e0b6d7e76b4da0";
 if(window.wcs) {
   wcs_do();
-  // 네이버 광고 전환 추적(wcs.trans 방식). campingcube.co.kr 키(s_17cf)를 마지막에 둔다
-  wcs_add["wa"] = "s_446019dd1ed4";
-  wcs.inflow("campingcube.co.kr");
-  wcs_do();
+  // 네이버 광고 전환 추적(wcs.trans 방식). 광고 공통키는 campingcube.co.kr용 하나만 쓴다
   wcs_add["wa"] = "s_17cf6ad769a2";
   wcs.inflow("campingcube.co.kr");
   wcs_do();
